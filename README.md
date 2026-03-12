@@ -1,4 +1,4 @@
-# ⚔️ Soul Knight Full Mod Guide
+# ⚔️ Soul Knight - KỴ SĨ NGUYÊN KHÍ Full Mod Guide 
 
 Hướng dẫn mod Kỵ Sĩ Nguyên Khí 100% hoàn chỉnh.
 
